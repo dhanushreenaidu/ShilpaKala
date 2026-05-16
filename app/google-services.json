@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "114411121074",
+    "project_id": "shilpakala-b89ac",
+    "storage_bucket": "shilpakala-b89ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114411121074:android:f3447ff19b72bda487dcab",
+        "android_client_info": {
+          "package_name": "com.shilpakala.showcase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114411121074-dqtdkiergtru5vgk157mjah9ns9i2438.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shilpakala.showcase",
+            "certificate_hash": "edabacdc3da32be06a2c351bdb0de94de3caf75d"
+          }
+        },
+        {
+          "client_id": "114411121074-nb3mpn7vphf6s0grrachphcho2dn7544.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcQiRR-3j5sXZLywUSU1ilXIzk8-MF_1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114411121074-nb3mpn7vphf6s0grrachphcho2dn7544.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
